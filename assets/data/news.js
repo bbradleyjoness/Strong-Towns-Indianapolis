@@ -1,5 +1,43 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-your-plastic-bottle-caps-could-become-a-park-bench-2026-11-30",
+    "title": "Your plastic bottle caps could become a park bench",
+    "source": "Mirror Indy",
+    "date": "2026-11-30",
+    "summary": "New Hope of Indiana’s Aktion Club , a leadership club for adults with disabilities, wants to collect 700 caps on Giving Tuesday, Dec. 1. Those caps will be melted down and turned into a park bench at a new wheelchair accessible park outside of New Hope’s...",
+    "categories": [
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/BRF-GIVING-TUESDAY-NEW-HOPE.png?fit=780%2C585&ssl=1",
+    "url": "https://mirrorindy.org/giving-tuesday-new-hope-indiana-donate-bottle-caps"
+  },
+  {
+    "id": "mirror-indy-indy-wayne-township-spar-over-central-state-hospital-cemetery-2026-11-30",
+    "title": "Indy, Wayne Township spar over Central State Hospital cemetery",
+    "source": "Mirror Indy",
+    "date": "2026-11-30",
+    "summary": "A memorial directory of patients buried at the Central State Hospital cemetery along North Tibbs Avenue Nov. 20, 2026.",
+    "categories": [
+      "community-action",
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/112026_CentralStateCem_ES07-scaled.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/indy-wayne-township-spar-over-central-state-hospital-cemetery"
+  },
+  {
+    "id": "mirror-indy-why-voters-say-the-south-side-of-indy-turned-blue-2026-11-30",
+    "title": "Why voters say the south side of Indy turned blue",
+    "source": "Mirror Indy",
+    "date": "2026-11-30",
+    "summary": "Nora Coulson (right), president of Perry Township Democratic Club, hugs Eva Rosberg (left), Indiana House District 93, on Nov. 16, 2026, at Mashcraft in Greenwood, during a party celebrating a historic “blue wave” of Democrats elected on the south side of...",
+    "categories": [
+      "community-action",
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/ENT-SOUTHSIDE-GOES-BLUE_SA01.jpg?fit=780%2C519&ssl=1",
+    "url": "https://mirrorindy.org/southside-indianapolis-perry-franklin-decatur-township-trustee-statehouse-2026-election-blue-wave"
+  },
+  {
     "id": "mirror-indy-want-to-cook-more-nutritious-meals-learn-how-dec-1-and-15-2026-11-25",
     "title": "Want to cook more nutritious meals? Learn how Dec. 1 and 15",
     "source": "Mirror Indy",
@@ -10,43 +48,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2023/11/Haughville-MCHD-Nutrition-class-4-scaled.jpg?fit=780%2C520&ssl=1",
     "url": "https://mirrorindy.org/free-nutrition-class-marion-county-public-health-department-gleaners-food-bank-decatur-township"
-  },
-  {
-    "id": "mirror-indy-how-uindy-is-helping-young-people-build-careers-in-construction-trades-2026-11-25",
-    "title": "How UIndy is helping young people build careers in construction trades",
-    "source": "Mirror Indy",
-    "date": "2026-11-25",
-    "summary": "Aunica Miller, a student in UIndy&#8217;s construction management program, listens Nov. 14, 2026, while visiting a construction site in Indianapolis. Miller is interested in getting certified to be a large crane operator in her future.",
-    "categories": [
-      "urbanism"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/ENT-UINDY-CONSTRUCTION-CLASSES_SA01.jpg?fit=780%2C519&ssl=1",
-    "url": "https://mirrorindy.org/uindy-construction-class-workforce-launchpad-onit-radiant-community-2026"
-  },
-  {
-    "id": "mirror-indy-here-s-who-won-democrat-caucus-vote-for-westside-council-seat-2026-11-24",
-    "title": "Here’s who won Democrat caucus vote for westside council seat",
-    "source": "Mirror Indy",
-    "date": "2026-11-24",
-    "summary": "Jaclyn Fries (second from left) won a vote among Democratic Party precinct committee members Nov. 23, 2026, to fill a vacancy on the Indianapolis City-County Council. Fries posed for a photo after the vote with current Democratic council members, left to...",
-    "categories": [
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/20261123_crista-wells-replacement_tf-scaled.jpg?fit=780%2C545&ssl=1",
-    "url": "https://mirrorindy.org/jaclyn-fries-wins-indianapolis-council-seat-caucus-vote-crista-wells-carla-simon"
-  },
-  {
-    "id": "mirror-indy-we-asked-ips-parents-how-they-feel-about-closing-schools-2026-11-24",
-    "title": "We asked IPS parents how they feel about closing schools",
-    "source": "Mirror Indy",
-    "date": "2026-11-24",
-    "summary": "Jess Martin’s son Julian, 8, prepares to ride his bike home after school on Nov. 20, 2026, at Benjamin Harrison Center for Inquiry 2 in Indianapolis.",
-    "categories": [
-      "community-action",
-      "mobility"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/20261120_IPS-PARENTS-REACT_BP_02.jpg?fit=780%2C510&ssl=1",
-    "url": "https://mirrorindy.org/ips-school-closure-proposal-families-feel-stuck-november-2026"
   },
   {
     "id": "wfyi-here-s-how-to-give-input-on-data-center-zoning-rules-in-indianapolis-2026-11-19",
