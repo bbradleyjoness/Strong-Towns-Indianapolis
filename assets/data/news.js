@@ -1,5 +1,54 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "wfyi-dc-blox-drops-request-for-113-million-in-tax-breaks-for-east-side-data-center-2026-12-02",
+    "title": "DC Blox drops request for $113 million in tax breaks for east side data center",
+    "source": "WFYI",
+    "date": "2026-12-02",
+    "summary": "Developer DC Blox withdrew its request for $113 million in tax breaks for a $1.8 billion data center campus on Indianapolis' east side, leaving the project's future uncertain.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://npr-brightspot.s3.amazonaws.com/62/49/ba0ad26640c99d5a67903623b9bf/no-data-center-sign-july26-fa.jpg",
+    "url": "https://www.wfyi.org/wfyi-news/2026-12-02/dc-blox-withdraws-tax-abatement-indianapolis-data-center"
+  },
+  {
+    "id": "wfyi-indianapolis-says-it-improved-one-of-its-cold-weather-shelters-to-address-compla-2026-12-02",
+    "title": "Indianapolis says it improved one of its cold weather shelters to address complaints",
+    "source": "WFYI",
+    "date": "2026-12-02",
+    "summary": "Several shelters to keep unhoused people in Indianapolis safe from the cold opened Dec. 1.",
+    "categories": [
+      "housing-care"
+    ],
+    "thumbnail": "https://npr.brightspotcdn.com/dims4/default/772b208/2147483647/strip/false/crop/1981x1114+0+0/resize/792x445!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F5d%2F0d6703144a3885135a75f231f59d%2Fwinter-shelter-jeremy-reuben-wfyi.jpg",
+    "url": "https://www.wfyi.org/wfyi-news/2026-12-02/indianapolis-says-it-improved-one-of-its-cold-weather-shelters-to-address-complaints"
+  },
+  {
+    "id": "mirror-indy-dc-blox-pulls-request-for-113m-in-tax-breaks-for-irvington-data-center-campus-2026-12-02",
+    "title": "DC Blox pulls request for $113M in tax breaks for Irvington data center campus",
+    "source": "Mirror Indy",
+    "date": "2026-12-02",
+    "summary": "Protesters go through security on July 15, 2026, before a public hearing and meeting of the Metropolitan Development Commission at the City-County Building in Indianapolis.",
+    "categories": [
+      "urbanism",
+      "community-action"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/07/07152026_DataCenterHearing0428.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-data-center-tax-break-request-pulled-dc-blox"
+  },
+  {
+    "id": "mirror-indy-indiana-report-details-825-million-in-data-center-tax-breaks-raises-questions-ab-2026-12-02",
+    "title": "Indiana report details $825 million in data center tax breaks, raises questions about water use",
+    "source": "Mirror Indy",
+    "date": "2026-12-02",
+    "summary": "The Meta data center site in Boone County is a mix of excavators and cranes on Tuesday, Dec. 1, 2026.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/meta-data-center-boone-1_ICC-1.jpeg?fit=780%2C585&ssl=1",
+    "url": "https://mirrorindy.org/indiana-report-details-825-million-in-data-center-tax-breaks-raises-questions-about-water-use"
+  },
+  {
     "id": "mirror-indy-the-nba-to-host-low-cost-health-fair-in-indianapolis-2026-12-01",
     "title": "The NBA to host low-cost health fair in Indianapolis",
     "source": "Mirror Indy",
@@ -10,18 +59,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2025/08/20250806_BUTLER-CAMPUS_BP_01-scaled.jpg?fit=780%2C481&ssl=1",
     "url": "https://mirrorindy.org/indianapolis-nba-total-health-fair-2026-cup-game-cancer-screenings-frederick-douglass-park-family-center"
-  },
-  {
-    "id": "mirror-indy-your-plastic-bottle-caps-could-become-a-park-bench-2026-11-30",
-    "title": "Your plastic bottle caps could become a park bench",
-    "source": "Mirror Indy",
-    "date": "2026-11-30",
-    "summary": "New Hope of Indiana’s Aktion Club , a leadership club for adults with disabilities, wants to collect 700 caps on Giving Tuesday, Dec. 1. Those caps will be melted down and turned into a park bench at a new wheelchair accessible park outside of New Hope’s...",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/11/BRF-GIVING-TUESDAY-NEW-HOPE.png?fit=780%2C585&ssl=1",
-    "url": "https://mirrorindy.org/giving-tuesday-new-hope-indiana-donate-bottle-caps"
   },
   {
     "id": "wfyi-here-s-how-to-give-input-on-data-center-zoning-rules-in-indianapolis-2026-11-19",
@@ -71,18 +108,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "",
     "url": "https://parks.indy.gov/discover-your-thing-five-ways-to-get-involved-with-indy-parks"
-  },
-  {
-    "id": "wfyi-committee-recommends-no-tax-break-for-controversial-indianapolis-data-center-2026-11-10",
-    "title": "Committee recommends no tax break for controversial Indianapolis data center",
-    "source": "WFYI",
-    "date": "2026-11-10",
-    "summary": "The data center developer DC Blox is seeking roughly $113 million in tax abatements for its $1.8 billion data campus planned for the city's east side near Irvington.",
-    "categories": [
-      "urbanism"
-    ],
-    "thumbnail": "https://npr-brightspot.s3.amazonaws.com/66/ba/47590708479c91404348b5388a1c/data-center-protesters-farrah-anderson-wfyi-1.jpg",
-    "url": "https://www.wfyi.org/wfyi-news/2026-11-09/committee-recommends-no-tax-break-for-controversial-indianapolis-data-center"
   },
   {
     "id": "indy-parks-wish-park-reopens-following-total-renovation-2026-10-26",
