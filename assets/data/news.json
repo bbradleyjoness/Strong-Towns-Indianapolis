@@ -1,5 +1,29 @@
 [
   {
+    "id": "mirror-indy-east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks-2026-12-04",
+    "title": "East side faith, community leaders demand city halt data center tax breaks",
+    "source": "Mirror Indy",
+    "date": "2026-12-04",
+    "summary": "Community leaders gather outside the City-County Building in Indianapolis, where they speak out against tax breaks for data centers.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/WRTV-5-BLACK-CHURCH-COALITION-DATA-CENTER-PKG_frame_2389-e1796343855374.jpeg?fit=780%2C439&ssl=1",
+    "url": "https://mirrorindy.org/east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks"
+  },
+  {
+    "id": "mirror-indy-get-legal-help-health-screening-at-free-event-2026-12-04",
+    "title": "Get legal help, health screening at free event",
+    "source": "Mirror Indy",
+    "date": "2026-12-04",
+    "summary": "A document about Indiana renter rights was provided by Indiana Legal Services during an eviction sealing clinic Aug. 26, 2024, at Eskenazi Health Thomas and Arlene Grande Campus on the east side of Indianapolis.",
+    "categories": [
+      "housing-care"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/02/eviction-sealing-clinic_TS03.jpg?fit=780%2C526&ssl=1",
+    "url": "https://mirrorindy.org/free-legal-help-health-screenings-indianapolis-civil-cases"
+  },
+  {
     "id": "mirror-indy-mae-jemison-talks-space-hope-and-the-next-generation-of-explorers-2026-12-03",
     "title": "Mae Jemison talks space, hope and the next generation of explorers",
     "source": "Mirror Indy",
@@ -24,18 +48,6 @@
     "url": "https://mirrorindy.org/indiana-measles-outbreak-epidemologist-iu-indianpolis-richard-fairbanks-school-of-public-health"
   },
   {
-    "id": "mirror-indy-a-community-art-center-is-moving-to-the-near-east-side-2026-12-03",
-    "title": "A community art center is moving to the near east side",
-    "source": "Mirror Indy",
-    "date": "2026-12-03",
-    "summary": "Fran Samarripa, owner of Line + Form Art Center, poses for a photo in front of its new location at 1641 E. Michigan St. on Dec. 2, 2026.",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/IMG_4402-scaled.jpg?fit=780%2C585&ssl=1",
-    "url": "https://mirrorindy.org/art-center-cafe-opens-in-holy-cross-neighborhood"
-  },
-  {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
     "title": "DC Blox drops request for $113M in tax breaks for east side data center",
     "source": "WFYI",
@@ -58,19 +70,6 @@
     ],
     "thumbnail": "https://npr.brightspotcdn.com/dims4/default/772b208/2147483647/strip/false/crop/1981x1114+0+0/resize/792x445!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F5d%2F0d6703144a3885135a75f231f59d%2Fwinter-shelter-jeremy-reuben-wfyi.jpg",
     "url": "https://www.wfyi.org/wfyi-news/2026-12-02/indianapolis-says-it-improved-one-of-its-cold-weather-shelters-to-address-complaints"
-  },
-  {
-    "id": "mirror-indy-dc-blox-pulls-request-for-113m-in-tax-breaks-for-irvington-data-center-campus-2026-12-02",
-    "title": "DC Blox pulls request for $113M in tax breaks for Irvington data center campus",
-    "source": "Mirror Indy",
-    "date": "2026-12-02",
-    "summary": "Protesters go through security on July 15, 2026, before a public hearing and meeting of the Metropolitan Development Commission at the City-County Building in Indianapolis.",
-    "categories": [
-      "urbanism",
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/07/07152026_DataCenterHearing0428.jpg?fit=780%2C520&ssl=1",
-    "url": "https://mirrorindy.org/indianapolis-data-center-tax-break-request-pulled-dc-blox"
   },
   {
     "id": "wfyi-here-s-how-to-give-input-on-data-center-zoning-rules-in-indianapolis-2026-11-19",
