@@ -1,5 +1,18 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-council-seeks-to-protect-eagle-creek-from-leap-district-water-2026-12-08",
+    "title": "Council seeks to protect Eagle Creek from LEAP district water",
+    "source": "Mirror Indy",
+    "date": "2026-12-08",
+    "summary": "Gulls searching for fish at Eagle Creek Park Dec. 8, 2026.",
+    "categories": [
+      "community-action",
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/120826_EagleCreek_ES01-scaled.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-city-council-eagle-creek-leap-district-resolution"
+  },
+  {
     "id": "mirror-indy-indygo-introduces-tap-to-pay-on-buses-2026-12-07",
     "title": "IndyGo introduces ‘tap to pay’ on buses",
     "source": "Mirror Indy",
@@ -35,30 +48,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/260520_DAY_Fletcher-Place-Townhomes-RRS_08-scaled.jpg?fit=780%2C521&ssl=1",
     "url": "https://mirrorindy.org/fletcher-place-townhomes-withdrawn-indianapolis-south-side-indiana-farm-bureau-insurance-buckingham-properties"
-  },
-  {
-    "id": "mirror-indy-east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks-2026-12-04",
-    "title": "East side faith, community leaders demand city halt data center tax breaks",
-    "source": "Mirror Indy",
-    "date": "2026-12-04",
-    "summary": "Community leaders gather outside the City-County Building in Indianapolis, where they speak out against tax breaks for data centers.",
-    "categories": [
-      "urbanism"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/WRTV-5-BLACK-CHURCH-COALITION-DATA-CENTER-PKG_frame_2389-e1796343855374.jpeg?fit=780%2C439&ssl=1",
-    "url": "https://mirrorindy.org/east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks"
-  },
-  {
-    "id": "mirror-indy-get-legal-help-health-screening-at-free-event-2026-12-04",
-    "title": "Get legal help, health screening at free event",
-    "source": "Mirror Indy",
-    "date": "2026-12-04",
-    "summary": "A document about Indiana renter rights was provided by Indiana Legal Services during an eviction sealing clinic Aug. 26, 2024, at Eskenazi Health Thomas and Arlene Grande Campus on the east side of Indianapolis.",
-    "categories": [
-      "housing-care"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/02/eviction-sealing-clinic_TS03.jpg?fit=780%2C526&ssl=1",
-    "url": "https://mirrorindy.org/free-legal-help-health-screenings-indianapolis-civil-cases"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
