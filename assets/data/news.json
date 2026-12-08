@@ -1,5 +1,42 @@
 [
   {
+    "id": "mirror-indy-indygo-introduces-tap-to-pay-on-buses-2026-12-07",
+    "title": "IndyGo introduces ‘tap to pay’ on buses",
+    "source": "Mirror Indy",
+    "date": "2026-12-07",
+    "summary": "IndyGo rolled out the “tap to pay” feature Nov. 30 for all regular bus routes, not including the reservation-based Americans with Disabilities Act transit service. That means you can use a debit card, credit card or mobile wallet (such as Apple Pay) when you...",
+    "categories": [
+      "mobility"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2025/06/Blue-Line-closure-FILE-IMAGE.jpg?fit=780%2C557&ssl=1",
+    "url": "https://mirrorindy.org/indygo-introduces-tap-pay-buses"
+  },
+  {
+    "id": "mirror-indy-donde-encontrar-refugio-si-te-encuentras-sin-hogar-este-invierno-en-indian-polis-2026-12-07",
+    "title": "Donde encontrar refugio si te encuentras sin hogar este invierno en Indianápolis",
+    "source": "Mirror Indy",
+    "date": "2026-12-07",
+    "summary": "A makeshift homeless shelter room inside a warehouse owned by the nonprofit Noble Industries is seen Dec. 1, 2025.",
+    "categories": [
+      "housing-care"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/01/20251201_WINTER-CONTINGENCY_tf-4.jpg?fit=780%2C559&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-sin-hogar-albergues-abiertos-invierno-2026"
+  },
+  {
+    "id": "mirror-indy-developer-withdraws-plans-for-fletcher-place-townhomes-2026-12-07",
+    "title": "Developer withdraws plans for Fletcher Place townhomes",
+    "source": "Mirror Indy",
+    "date": "2026-12-07",
+    "summary": "Original caption: The marker at the entry of the historic Fletcher Place neighborhood shown May 20, 2026, in Indianapolis. The Fletcher Place Historic District became listed on the National Register of Historic Places in 1982. That same year, with the support...",
+    "categories": [
+      "housing-care",
+      "community-action"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/260520_DAY_Fletcher-Place-Townhomes-RRS_08-scaled.jpg?fit=780%2C521&ssl=1",
+    "url": "https://mirrorindy.org/fletcher-place-townhomes-withdrawn-indianapolis-south-side-indiana-farm-bureau-insurance-buckingham-properties"
+  },
+  {
     "id": "mirror-indy-east-side-faith-community-leaders-demand-city-halt-data-center-tax-breaks-2026-12-04",
     "title": "East side faith, community leaders demand city halt data center tax breaks",
     "source": "Mirror Indy",
@@ -22,30 +59,6 @@
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/02/eviction-sealing-clinic_TS03.jpg?fit=780%2C526&ssl=1",
     "url": "https://mirrorindy.org/free-legal-help-health-screenings-indianapolis-civil-cases"
-  },
-  {
-    "id": "mirror-indy-mae-jemison-talks-space-hope-and-the-next-generation-of-explorers-2026-12-03",
-    "title": "Mae Jemison talks space, hope and the next generation of explorers",
-    "source": "Mirror Indy",
-    "date": "2026-12-03",
-    "summary": "CEO of the Indianapolis Public Library, Gregory Hill Sr. and Astronaut, physician and author, Mae Jemison at Fall Fest 2026.",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/mae-jemison-and-gregory-hill-IndianapolisRecorder.jpg?fit=696%2C391&ssl=1",
-    "url": "https://mirrorindy.org/mae-jemison-talks-space-hope-and-the-next-generation-of-explorers"
-  },
-  {
-    "id": "mirror-indy-indiana-has-more-than-300-measles-cases-what-you-need-to-know-2026-12-03",
-    "title": "Indiana has more than 300 measles cases. What you need to know.",
-    "source": "Mirror Indy",
-    "date": "2026-12-03",
-    "summary": "As measles cases rise in a dozen states, Indianapolis Public Schools are asking students to get vaccinated before spring break.",
-    "categories": [
-      "housing-care"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2025/03/AdobeStock_326143658-scaled.jpeg?fit=780%2C521&ssl=1",
-    "url": "https://mirrorindy.org/indiana-measles-outbreak-epidemologist-iu-indianpolis-richard-fairbanks-school-of-public-health"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
