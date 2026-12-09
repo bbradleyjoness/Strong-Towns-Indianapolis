@@ -1,5 +1,18 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-eagle-creek-group-sues-epa-local-agencies-over-leap-water-project-2026-12-09",
+    "title": "Eagle Creek group sues EPA, local agencies over LEAP water project",
+    "source": "Mirror Indy",
+    "date": "2026-12-09",
+    "summary": "Fishback Creek, which streams into Eagle Creek Reservoir, is seen at the Starling Overlook, Wednesday, Jan. 14, 2026.",
+    "categories": [
+      "urbanism",
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/leap-lawsuit-12082026_IndyStar.jpeg?fit=780%2C437&ssl=1",
+    "url": "https://mirrorindy.org/eagle-creek-group-sues-epa-local-agencies-over-leap-water-project"
+  },
+  {
     "id": "mirror-indy-council-seeks-to-protect-eagle-creek-from-leap-district-water-2026-12-08",
     "title": "Council seeks to protect Eagle Creek from LEAP district water",
     "source": "Mirror Indy",
@@ -23,31 +36,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2025/06/Blue-Line-closure-FILE-IMAGE.jpg?fit=780%2C557&ssl=1",
     "url": "https://mirrorindy.org/indygo-introduces-tap-pay-buses"
-  },
-  {
-    "id": "mirror-indy-donde-encontrar-refugio-si-te-encuentras-sin-hogar-este-invierno-en-indian-polis-2026-12-07",
-    "title": "Donde encontrar refugio si te encuentras sin hogar este invierno en Indianápolis",
-    "source": "Mirror Indy",
-    "date": "2026-12-07",
-    "summary": "A makeshift homeless shelter room inside a warehouse owned by the nonprofit Noble Industries is seen Dec. 1, 2025.",
-    "categories": [
-      "housing-care"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/01/20251201_WINTER-CONTINGENCY_tf-4.jpg?fit=780%2C559&ssl=1",
-    "url": "https://mirrorindy.org/indianapolis-sin-hogar-albergues-abiertos-invierno-2026"
-  },
-  {
-    "id": "mirror-indy-developer-withdraws-plans-for-fletcher-place-townhomes-2026-12-07",
-    "title": "Developer withdraws plans for Fletcher Place townhomes",
-    "source": "Mirror Indy",
-    "date": "2026-12-07",
-    "summary": "Original caption: The marker at the entry of the historic Fletcher Place neighborhood shown May 20, 2026, in Indianapolis. The Fletcher Place Historic District became listed on the National Register of Historic Places in 1982. That same year, with the support...",
-    "categories": [
-      "housing-care",
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/260520_DAY_Fletcher-Place-Townhomes-RRS_08-scaled.jpg?fit=780%2C521&ssl=1",
-    "url": "https://mirrorindy.org/fletcher-place-townhomes-withdrawn-indianapolis-south-side-indiana-farm-bureau-insurance-buckingham-properties"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
@@ -84,18 +72,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://npr.brightspotcdn.com/dims4/default/b6f5a8b/2147483647/strip/false/crop/1760x920+0+0/resize/792x414!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2F99%2F222f759240608d5ba7914e71e281%2Fdata-center-server-rack-lightsaber-collection-unsplash.jpg",
     "url": "https://www.wfyi.org/wfyi-news/2026-11-19/marion-county-indianapolis-data-center-committee-meeting-schedule-zoning-rules"
-  },
-  {
-    "id": "wfyi-indianapolis-rolls-out-winter-contingency-plans-for-people-experiencing-homeless-2026-11-18",
-    "title": "Indianapolis rolls out winter contingency plans for people experiencing homelessness",
-    "source": "WFYI",
-    "date": "2026-11-18",
-    "summary": "Indianapolis announced its Winter Contingency plan, which offers places for people who are unhoused to escape freezing temperatures and safely stay warm.",
-    "categories": [
-      "housing-care"
-    ],
-    "thumbnail": "https://npr-brightspot.s3.amazonaws.com/legacy/files/wfyi/articles/original/shelters-zach-bundy-wfyi.jpg",
-    "url": "https://www.wfyi.org/wfyi-news/2026-11-18/indianapolis-rolls-out-winter-contingency-plans-for-people-experiencing-homelessness"
   },
   {
     "id": "indy-parks-indy-parks-announces-major-new-technology-modernization-2026-11-17",
