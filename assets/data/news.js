@@ -1,5 +1,43 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-flood-forces-80-year-old-ravenswood-resident-into-assisted-living-2026-12-10",
+    "title": "Flood forces 80-year-old Ravenswood resident into assisted living",
+    "source": "Mirror Indy",
+    "date": "2026-12-10",
+    "summary": "All summer, Murph Damron patiently watched the tomatoes in her garden, which were just visible from her back window if she held up a pair of binoculars. She was ready to call her friend who makes the best prosciutto the minute they ripened. But this August,...",
+    "categories": [
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/MURPH_Lead4_WP.jpg?fit=780%2C597&ssl=1",
+    "url": "https://mirrorindy.org/flood-forces-80-year-old-ravenswood-resident-into-assisted-living"
+  },
+  {
+    "id": "mirror-indy-should-data-center-developers-money-be-used-for-public-art-2026-12-10",
+    "title": "Should data center developers’ money be used for public art?",
+    "source": "Mirror Indy",
+    "date": "2026-12-10",
+    "summary": "Artist Tusk One adds final touches to his mural Tuesday, Feb. 13, 2024, in downtown Indianapolis. Local artists have painted murals along the Pennsylvania and Delaware Street railroad underpasses, part of a public art collaboration between multiple...",
+    "categories": [
+      "urbanism",
+      "community-action"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2023/11/nba-all-star-art-downtown_JRW013.jpg?fit=780%2C507&ssl=1",
+    "url": "https://mirrorindy.org/data-center-money-indianapolis-public-art-neighborhood"
+  },
+  {
+    "id": "mirror-indy-dc-blox-pulled-its-tax-break-request-eastsiders-think-the-fight-isn-t-over-2026-12-10",
+    "title": "DC Blox pulled its tax break request. Eastsiders think the fight isn’t over.",
+    "source": "Mirror Indy",
+    "date": "2026-12-10",
+    "summary": "Protestors gather on July 15, 2026, during a public hearing and meeting of the Metropolitan Development Commission at the City-County Building in Indianapolis.",
+    "categories": [
+      "community-action",
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/07/07152026_DataCenterHearing0829.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/dc-blox-data-center-irvington-indianapolis-east-side-tax-breaks"
+  },
+  {
     "id": "mirror-indy-merkley-resigns-as-ophs-director-calls-it-a-personal-decision-2026-12-09",
     "title": "Merkley resigns as OPHS director, calls it a ‘personal decision’",
     "source": "Mirror Indy",
@@ -24,19 +62,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/leap-lawsuit-12082026_IndyStar.jpeg?fit=780%2C437&ssl=1",
     "url": "https://mirrorindy.org/eagle-creek-group-sues-epa-local-agencies-over-leap-water-project"
-  },
-  {
-    "id": "mirror-indy-council-seeks-to-protect-eagle-creek-from-leap-district-water-2026-12-08",
-    "title": "Council seeks to protect Eagle Creek from LEAP district water",
-    "source": "Mirror Indy",
-    "date": "2026-12-08",
-    "summary": "Gulls searching for fish at Eagle Creek Park Dec. 8, 2026.",
-    "categories": [
-      "community-action",
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/120826_EagleCreek_ES01-scaled.jpg?fit=780%2C520&ssl=1",
-    "url": "https://mirrorindy.org/indianapolis-city-council-eagle-creek-leap-district-resolution"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
@@ -98,17 +123,5 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "",
     "url": "https://parks.indy.gov/discover-your-thing-five-ways-to-get-involved-with-indy-parks"
-  },
-  {
-    "id": "indy-parks-wish-park-reopens-following-total-renovation-2026-10-26",
-    "title": "WISH Park Reopens Following Total Renovation",
-    "source": "Indy Parks",
-    "date": "2026-10-26",
-    "summary": "INDIANAPOLIS – Today marked the completion of enhancements to WISH Park on the city’s north side. The park was fully renovated this year with funding from the Lilly Endowment and Councilor Directed funding secured by Councilor Robinson. The neighborhood park...",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "",
-    "url": "https://parks.indy.gov/wish-park-reopens-following-total-renovation"
   }
 ];
