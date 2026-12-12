@@ -1,5 +1,55 @@
 [
   {
+    "id": "mirror-indy-nearly-half-of-indiana-s-recently-elected-school-board-candidates-ran-without-pa-2026-12-11",
+    "title": "Nearly half of Indiana’s recently elected school board candidates ran without party affiliations",
+    "source": "Mirror Indy",
+    "date": "2026-12-11",
+    "summary": "School buses wait for Indiana students on Aug. 6, 2026.",
+    "categories": [
+      "community-action",
+      "mobility"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/school-board-affiliations-1_ICC.jpeg?fit=780%2C585&ssl=1",
+    "url": "https://mirrorindy.org/nearly-half-of-indianas-recently-elected-school-board-candidates-ran-without-party-affiliations"
+  },
+  {
+    "id": "mirror-indy-pike-township-school-board-votes-to-end-superintendent-larry-young-s-contract-2026-12-11",
+    "title": "Pike Township school board votes to end Superintendent Larry Young’s contract",
+    "source": "Mirror Indy",
+    "date": "2026-12-11",
+    "summary": "Interim superintendent Larry Young speaks to a parent at Lincoln Middle School on Thursday, June 9, 2022. Young’s entire 24-year career in education is at Pike Township Schools.",
+    "categories": [
+      "community-action",
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/pike-twp-super-young_WFYI.jpeg?fit=780%2C439&ssl=1",
+    "url": "https://mirrorindy.org/pike-township-school-board-votes-to-end-superintendent-larry-youngs-contract"
+  },
+  {
+    "id": "mirror-indy-marian-university-to-partner-with-employers-to-offer-training-2026-12-11",
+    "title": "Marian University to partner with employers to offer training",
+    "source": "Mirror Indy",
+    "date": "2026-12-11",
+    "summary": "Marian University chancellor and chief operating officer Kenith Britt speaks during the announcement of the Knight WORKS program Dec. 11, 2026.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/marian-workforce-12112026.jpg?fit=780%2C439&ssl=1",
+    "url": "https://mirrorindy.org/marian-university-knight-works-program-work-training-2026"
+  },
+  {
+    "id": "mirror-indy-indianapolis-director-resigns-for-personal-reasons-2026-12-11",
+    "title": "Indianapolis director resigns for ‘personal reasons’",
+    "source": "Mirror Indy",
+    "date": "2026-12-11",
+    "summary": "Andrew Merkley, director of the Office of Public Health and Safety, speaks to media during a tour of a warehouse owned by the nonprofit Noble Industries on Dec. 1, 2025, in Indianapolis. The site serves as a homelessness winter contingency overflow shelter.",
+    "categories": [
+      "housing-care"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/01/20251201_WINTER-CONTINGENCY_tf-5.jpg?fit=780%2C547&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-office-of-public-health-and-safety-director-andrew-merkley-resigns"
+  },
+  {
     "id": "mirror-indy-flood-forces-80-year-old-ravenswood-resident-into-assisted-living-2026-12-10",
     "title": "Flood forces 80-year-old Ravenswood resident into assisted living",
     "source": "Mirror Indy",
@@ -38,32 +88,6 @@
     "url": "https://mirrorindy.org/dc-blox-data-center-irvington-indianapolis-east-side-tax-breaks"
   },
   {
-    "id": "mirror-indy-merkley-resigns-as-ophs-director-calls-it-a-personal-decision-2026-12-09",
-    "title": "Merkley resigns as OPHS director, calls it a ‘personal decision’",
-    "source": "Mirror Indy",
-    "date": "2026-12-09",
-    "summary": "Andrew Merkley, director of the Office of Public Health and Safety, presents findings from an audit of the department during a meeting of the Public Safety and Criminal Justice Committee on May 13, 2026, at the City-County Building in Indianapolis.",
-    "categories": [
-      "housing-care",
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/260513_DAY-OPHS-AUDIT-COUNCIL_DM001.jpg?fit=780%2C519&ssl=1",
-    "url": "https://mirrorindy.org/andrew-merkley-resigns-indianapolis-ophs-director-joe-hogsett"
-  },
-  {
-    "id": "mirror-indy-eagle-creek-group-sues-epa-local-agencies-over-leap-water-project-2026-12-09",
-    "title": "Eagle Creek group sues EPA, local agencies over LEAP water project",
-    "source": "Mirror Indy",
-    "date": "2026-12-09",
-    "summary": "Fishback Creek, which streams into Eagle Creek Reservoir, is seen at the Starling Overlook, Wednesday, Jan. 14, 2026.",
-    "categories": [
-      "urbanism",
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/leap-lawsuit-12082026_IndyStar.jpeg?fit=780%2C437&ssl=1",
-    "url": "https://mirrorindy.org/eagle-creek-group-sues-epa-local-agencies-over-leap-water-project"
-  },
-  {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
     "title": "DC Blox drops request for $113M in tax breaks for east side data center",
     "source": "WFYI",
@@ -86,18 +110,6 @@
     ],
     "thumbnail": "https://npr.brightspotcdn.com/dims4/default/772b208/2147483647/strip/false/crop/1981x1114+0+0/resize/792x445!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F5d%2F0d6703144a3885135a75f231f59d%2Fwinter-shelter-jeremy-reuben-wfyi.jpg",
     "url": "https://www.wfyi.org/wfyi-news/2026-12-02/indianapolis-says-it-improved-one-of-its-cold-weather-shelters-to-address-complaints"
-  },
-  {
-    "id": "wfyi-here-s-how-to-give-input-on-data-center-zoning-rules-in-indianapolis-2026-11-19",
-    "title": "Here's how to give input on data center zoning rules in Indianapolis",
-    "source": "WFYI",
-    "date": "2026-11-19",
-    "summary": "A Marion County group tasked with drafting a zoning ordinance for future data center development announced a kick-off event on Dec. 5. It wants the public to participate in the process.",
-    "categories": [
-      "urbanism"
-    ],
-    "thumbnail": "https://npr.brightspotcdn.com/dims4/default/b6f5a8b/2147483647/strip/false/crop/1760x920+0+0/resize/792x414!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2F99%2F222f759240608d5ba7914e71e281%2Fdata-center-server-rack-lightsaber-collection-unsplash.jpg",
-    "url": "https://www.wfyi.org/wfyi-news/2026-11-19/marion-county-indianapolis-data-center-committee-meeting-schedule-zoning-rules"
   },
   {
     "id": "indy-parks-indy-parks-announces-major-new-technology-modernization-2026-11-17",
