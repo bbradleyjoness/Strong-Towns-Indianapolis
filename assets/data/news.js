@@ -1,5 +1,41 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-democratic-beech-grove-mayor-announces-2027-bid-2026-12-14",
+    "title": "Democratic Beech Grove mayor announces 2027 bid",
+    "source": "Mirror Indy",
+    "date": "2026-12-14",
+    "summary": "Beech Grove Mayor Jim Coffman speaks during his State of the City address at Hornet Park Community Center in Beech Grove on May 14, 2026.",
+    "categories": [
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/051426_BEECHGROVESTATEOFCITY_AR_078-scaled.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/beech-grove-2027-indiana-election-announcement-mayor-jim-coffman-southside"
+  },
+  {
+    "id": "mirror-indy-mary-s-magical-mission-ensuring-kids-don-t-miss-out-on-the-holidays-2026-12-14",
+    "title": "Mary’s Magical Mission: Ensuring kids don’t miss out on the holidays",
+    "source": "Mirror Indy",
+    "date": "2026-12-14",
+    "summary": "Jacqueline Ardon and a Mary Rigg Neighborhood Center volunteer look at a potential gift Dec. 14, 2026.",
+    "categories": [
+      "community-action"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/121426_MaryRiggXmas_ES05-scaled.jpg?fit=780%2C548&ssl=1",
+    "url": "https://mirrorindy.org/west-indianapolis-mary-rigg-magical-mission-christmas-holidays"
+  },
+  {
+    "id": "mirror-indy-purdue-purchases-another-building-on-indiana-avenue-2026-12-14",
+    "title": "Purdue purchases another building on Indiana Avenue",
+    "source": "Mirror Indy",
+    "date": "2026-12-14",
+    "summary": "Purdue will purchase the Sigma Theta Tau Building, located at 550 W. North St. in Indianapolis.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/STT-with-signs-scaled.jpg?fit=780%2C585&ssl=1",
+    "url": "https://mirrorindy.org/purdue-university-indianapolis-sigma-theta-tau-building-indiana-avenue"
+  },
+  {
     "id": "mirror-indy-nearly-half-of-indiana-s-recently-elected-school-board-candidates-ran-without-pa-2026-12-11",
     "title": "Nearly half of Indiana’s recently elected school board candidates ran without party affiliations",
     "source": "Mirror Indy",
@@ -48,44 +84,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/01/20251201_WINTER-CONTINGENCY_tf-5.jpg?fit=780%2C547&ssl=1",
     "url": "https://mirrorindy.org/indianapolis-office-of-public-health-and-safety-director-andrew-merkley-resigns"
-  },
-  {
-    "id": "mirror-indy-flood-forces-80-year-old-ravenswood-resident-into-assisted-living-2026-12-10",
-    "title": "Flood forces 80-year-old Ravenswood resident into assisted living",
-    "source": "Mirror Indy",
-    "date": "2026-12-10",
-    "summary": "All summer, Murph Damron patiently watched the tomatoes in her garden, which were just visible from her back window if she held up a pair of binoculars. She was ready to call her friend who makes the best prosciutto the minute they ripened. But this August,...",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/MURPH_Lead4_WP.jpg?fit=780%2C597&ssl=1",
-    "url": "https://mirrorindy.org/flood-forces-80-year-old-ravenswood-resident-into-assisted-living"
-  },
-  {
-    "id": "mirror-indy-should-data-center-developers-money-be-used-for-public-art-2026-12-10",
-    "title": "Should data center developers’ money be used for public art?",
-    "source": "Mirror Indy",
-    "date": "2026-12-10",
-    "summary": "Artist Tusk One adds final touches to his mural Tuesday, Feb. 13, 2024, in downtown Indianapolis. Local artists have painted murals along the Pennsylvania and Delaware Street railroad underpasses, part of a public art collaboration between multiple...",
-    "categories": [
-      "urbanism",
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2023/11/nba-all-star-art-downtown_JRW013.jpg?fit=780%2C507&ssl=1",
-    "url": "https://mirrorindy.org/data-center-money-indianapolis-public-art-neighborhood"
-  },
-  {
-    "id": "mirror-indy-dc-blox-pulled-its-tax-break-request-eastsiders-think-the-fight-isn-t-over-2026-12-10",
-    "title": "DC Blox pulled its tax break request. Eastsiders think the fight isn’t over.",
-    "source": "Mirror Indy",
-    "date": "2026-12-10",
-    "summary": "Protestors gather on July 15, 2026, during a public hearing and meeting of the Metropolitan Development Commission at the City-County Building in Indianapolis.",
-    "categories": [
-      "community-action",
-      "urbanism"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/07/07152026_DataCenterHearing0829.jpg?fit=780%2C520&ssl=1",
-    "url": "https://mirrorindy.org/dc-blox-data-center-irvington-indianapolis-east-side-tax-breaks"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
