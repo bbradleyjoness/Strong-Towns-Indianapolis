@@ -1,5 +1,30 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "wfyi-tax-break-vote-for-martindale-brightwood-data-center-is-delayed-after-mayor-s-re-2026-12-16",
+    "title": "Tax break vote for Martindale-Brightwood data center is delayed after mayor's request",
+    "source": "WFYI",
+    "date": "2026-12-16",
+    "summary": "The city of Indianapolis is requesting the Metropolitan Development Commission delay a decision planned Wednesday on whether to approve a tax break package for the Metrobloks data center project for the Martindale Brightwood neighborhood.",
+    "categories": [
+      "urbanism",
+      "community-action"
+    ],
+    "thumbnail": "https://npr.brightspotcdn.com/dims4/default/166fe8e/2147483647/strip/false/crop/1920x1080+0+0/resize/792x446!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2Ffa%2F116d1639452fbd52e7001e5d56fb%2Fprotect-martindale-brightwood-sign-wfyi-zb.png",
+    "url": "https://www.wfyi.org/wfyi-news/2026-12-16/city-asks-for-delay-on-tax-break-vote-for-martindale-brightwood-data-center"
+  },
+  {
+    "id": "mirror-indy-retired-indy-science-teacher-brings-back-old-school-learning-2026-12-16",
+    "title": "Retired Indy science teacher brings back ‘old school’ learning",
+    "source": "Mirror Indy",
+    "date": "2026-12-16",
+    "summary": "Stacy Schurtz helps students from South Grove Elementary build circuits at a STEAM Craft Lab session Dec. 10, 2026, at Hornet Park Community Center.",
+    "categories": [
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/IMG_2275-scaled.jpg?fit=780%2C585&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-steam-craft-lab-science-art-enrichment-program-stacy-schurtz"
+  },
+  {
     "id": "mirror-indy-boone-county-takes-step-to-send-leap-wastewater-away-from-indianapolis-2026-12-15",
     "title": "Boone County takes step to send LEAP wastewater away from Indianapolis",
     "source": "Mirror Indy",
@@ -34,30 +59,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/051426_BEECHGROVESTATEOFCITY_AR_078-scaled.jpg?fit=780%2C520&ssl=1",
     "url": "https://mirrorindy.org/beech-grove-2027-indiana-election-announcement-mayor-jim-coffman-southside"
-  },
-  {
-    "id": "mirror-indy-mary-s-magical-mission-ensuring-kids-don-t-miss-out-on-the-holidays-2026-12-14",
-    "title": "Mary’s Magical Mission: Ensuring kids don’t miss out on the holidays",
-    "source": "Mirror Indy",
-    "date": "2026-12-14",
-    "summary": "Jacqueline Ardon and a Mary Rigg Neighborhood Center volunteer look at a potential gift Dec. 14, 2026.",
-    "categories": [
-      "community-action"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/121426_MaryRiggXmas_ES05-scaled.jpg?fit=780%2C548&ssl=1",
-    "url": "https://mirrorindy.org/west-indianapolis-mary-rigg-magical-mission-christmas-holidays"
-  },
-  {
-    "id": "mirror-indy-purdue-purchases-another-building-on-indiana-avenue-2026-12-14",
-    "title": "Purdue purchases another building on Indiana Avenue",
-    "source": "Mirror Indy",
-    "date": "2026-12-14",
-    "summary": "Purdue will purchase the Sigma Theta Tau Building, located at 550 W. North St. in Indianapolis.",
-    "categories": [
-      "urbanism"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/STT-with-signs-scaled.jpg?fit=780%2C585&ssl=1",
-    "url": "https://mirrorindy.org/purdue-university-indianapolis-sigma-theta-tau-building-indiana-avenue"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
