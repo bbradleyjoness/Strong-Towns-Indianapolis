@@ -13,6 +13,19 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     "url": "https://www.wfyi.org/wfyi-news/2026-12-16/city-asks-for-delay-on-tax-break-vote-for-martindale-brightwood-data-center"
   },
   {
+    "id": "mirror-indy-mears-explains-why-he-s-running-for-mayor-after-winning-prosecutor-election-2026-12-16",
+    "title": "Mears explains why he’s running for mayor after winning prosecutor election",
+    "source": "Mirror Indy",
+    "date": "2026-12-16",
+    "summary": "Marion County Prosecutor Ryan Mears announced his run for mayor during a press conference Dec. 8, 2026, in Indianapolis.",
+    "categories": [
+      "community-action",
+      "housing-care"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/DAY-RYAN-MEARS-MAYOR_EH08.jpg?fit=780%2C495&ssl=1",
+    "url": "https://mirrorindy.org/indiana-election-ryan-mears-talks-decision-run-indianapolis-mayor-2027-joe-hogsett"
+  },
+  {
     "id": "mirror-indy-retired-indy-science-teacher-brings-back-old-school-learning-2026-12-16",
     "title": "Retired Indy science teacher brings back ‘old school’ learning",
     "source": "Mirror Indy",
@@ -47,18 +60,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/Jenna-test-20-fascinating-neighbors.png?fit=780%2C585&ssl=1",
     "url": "https://mirrorindy.org/20-fascinating-indianapolis-neighbors"
-  },
-  {
-    "id": "mirror-indy-democratic-beech-grove-mayor-announces-2027-bid-2026-12-14",
-    "title": "Democratic Beech Grove mayor announces 2027 bid",
-    "source": "Mirror Indy",
-    "date": "2026-12-14",
-    "summary": "Beech Grove Mayor Jim Coffman speaks during his State of the City address at Hornet Park Community Center in Beech Grove on May 14, 2026.",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/05/051426_BEECHGROVESTATEOFCITY_AR_078-scaled.jpg?fit=780%2C520&ssl=1",
-    "url": "https://mirrorindy.org/beech-grove-2027-indiana-election-announcement-mayor-jim-coffman-southside"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
