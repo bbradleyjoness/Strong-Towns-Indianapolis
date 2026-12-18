@@ -1,5 +1,17 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-ivy-tech-enrollment-grows-23-over-five-years-2026-12-17",
+    "title": "Ivy Tech enrollment grows 23% over five years",
+    "source": "Mirror Indy",
+    "date": "2026-12-17",
+    "summary": "At a time when most of the state’s regional four-year colleges have had lower enrollment, Ivy Tech Community College is bucking the trend.",
+    "categories": [
+      "urbanism"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/Ivy-Tech-growth_05.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/ivy-tech-enrollment-growth"
+  },
+  {
     "id": "mirror-indy-measles-cases-continue-to-spread-throughout-indiana-2026-12-17",
     "title": "Measles cases continue to spread throughout Indiana",
     "source": "Mirror Indy",
@@ -48,18 +60,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/IMG_2275-scaled.jpg?fit=780%2C585&ssl=1",
     "url": "https://mirrorindy.org/indianapolis-steam-craft-lab-science-art-enrichment-program-stacy-schurtz"
-  },
-  {
-    "id": "mirror-indy-boone-county-takes-step-to-send-leap-wastewater-away-from-indianapolis-2026-12-15",
-    "title": "Boone County takes step to send LEAP wastewater away from Indianapolis",
-    "source": "Mirror Indy",
-    "date": "2026-12-15",
-    "summary": "Swans and ducks float in the water at Eagle Creek Park on Oct. 4, 2026, in Indianapolis.",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/10/eagle-creek_iphone_jrw04.jpg?fit=780%2C519&ssl=1",
-    "url": "https://mirrorindy.org/eagle-creek-boone-county-board-approves-prairie-creek-leap-district"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
