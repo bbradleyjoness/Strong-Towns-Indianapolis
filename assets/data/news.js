@@ -50,18 +50,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     "url": "https://mirrorindy.org/indiana-election-ryan-mears-talks-decision-run-indianapolis-mayor-2027-joe-hogsett"
   },
   {
-    "id": "mirror-indy-retired-indy-science-teacher-brings-back-old-school-learning-2026-12-16",
-    "title": "Retired Indy science teacher brings back ‘old school’ learning",
-    "source": "Mirror Indy",
-    "date": "2026-12-16",
-    "summary": "Stacy Schurtz helps students from South Grove Elementary build circuits at a STEAM Craft Lab session Dec. 10, 2026, at Hornet Park Community Center.",
-    "categories": [
-      "public-space"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/IMG_2275-scaled.jpg?fit=780%2C585&ssl=1",
-    "url": "https://mirrorindy.org/indianapolis-steam-craft-lab-science-art-enrichment-program-stacy-schurtz"
-  },
-  {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
     "title": "DC Blox drops request for $113M in tax breaks for east side data center",
     "source": "WFYI",
