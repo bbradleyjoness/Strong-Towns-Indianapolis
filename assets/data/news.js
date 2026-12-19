@@ -1,5 +1,17 @@
 globalThis.STRONG_TOWNS_NEWS_ITEMS = [
   {
+    "id": "mirror-indy-colts-to-shift-training-camp-south-of-eagle-creek-park-2026-12-18",
+    "title": "Colts to shift training camp south of Eagle Creek Park",
+    "source": "Mirror Indy",
+    "date": "2026-12-18",
+    "summary": "The Indiana Farm Bureau Football Center, 7001 W. 56th St. Dec. 17, 2026.",
+    "categories": [
+      "public-space"
+    ],
+    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/121726_ColtsParks_ES03-scaled.jpg?fit=780%2C520&ssl=1",
+    "url": "https://mirrorindy.org/indianapolis-colts-practice-field-eagle-creek-geisse-soccer-comp"
+  },
+  {
     "id": "mirror-indy-ivy-tech-enrollment-grows-23-over-five-years-2026-12-17",
     "title": "Ivy Tech enrollment grows 23% over five years",
     "source": "Mirror Indy",
@@ -35,19 +47,6 @@ globalThis.STRONG_TOWNS_NEWS_ITEMS = [
     ],
     "thumbnail": "https://npr.brightspotcdn.com/dims4/default/166fe8e/2147483647/strip/false/crop/1920x1080+0+0/resize/792x446!/quality/90?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2Ffa%2F116d1639452fbd52e7001e5d56fb%2Fprotect-martindale-brightwood-sign-wfyi-zb.png",
     "url": "https://www.wfyi.org/wfyi-news/2026-12-16/city-asks-for-delay-on-tax-break-vote-for-martindale-brightwood-data-center"
-  },
-  {
-    "id": "mirror-indy-mears-explains-why-he-s-running-for-mayor-after-winning-prosecutor-election-2026-12-16",
-    "title": "Mears explains why he’s running for mayor after winning prosecutor election",
-    "source": "Mirror Indy",
-    "date": "2026-12-16",
-    "summary": "Marion County Prosecutor Ryan Mears announced his run for mayor during a press conference Dec. 8, 2026, in Indianapolis.",
-    "categories": [
-      "community-action",
-      "housing-care"
-    ],
-    "thumbnail": "https://i0.wp.com/mirrorindy.org/wp-content/uploads/2026/12/DAY-RYAN-MEARS-MAYOR_EH08.jpg?fit=780%2C495&ssl=1",
-    "url": "https://mirrorindy.org/indiana-election-ryan-mears-talks-decision-run-indianapolis-mayor-2027-joe-hogsett"
   },
   {
     "id": "wfyi-dc-blox-drops-request-for-113m-in-tax-breaks-for-east-side-data-center-2026-12-02",
